@@ -52,9 +52,11 @@ In keyword-driven tests, every action to be performed (a mouse click, keystroke,
 ![capture-play-verify](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/captur-pla-verify.jpg)
 
 ### 2.3 Evaluation
-All the tests results were 100% Successful, The test cases had been done, in Local Machine Host Windows 10 (x64) Education Edition, build 16299, Chrome browser - Version 74.0.3729.131 (Official Build) (64-bit)- Angular-CL Local server.
-Further testing need to be done with different hosts, operating systems, web-servers, and browsers.
+All local machine test results manually, and automated were [100% Successful](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/IVT%20FR%20TestReport.pdf), The test cases had been done, in Local Machine Host Windows 10 (x64) Education Edition, build 16299, Angular-CL Local server - Chrome browser - Version 74.0.3729.131 (Official Build) (64-bit), and 1366x768 pixl screen resolution.
+Further testing need to be done with different hosts, operating systems, web-servers, browsers, and screen resolutions.
+Due to the current local server running environment the [cloud cross browsers test did not work.](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/CrossBrowsersTest.jpg)
 
+**Conclusions and Suggestions** All the created structured library for testing, those tests can any time smoothly automated latter smoothly by changing the parameters and variables at the chosen check-points. Even more complete parameters/variable data-sets can be used,Thanks for automation, Recommended that all test cases wrapped into one test suit to be done after launching the project to a web-server. Data-driven tests can also be done and test project database can be generated and documented or even more advanced Modeling testing approach -----> 
 To be continue ....
 ***
 **Appendix:**
