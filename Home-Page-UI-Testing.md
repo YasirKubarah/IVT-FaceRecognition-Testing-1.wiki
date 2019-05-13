@@ -14,7 +14,7 @@ Below I will try to show some examples of GUI testing tools, frameworks and solu
 Selenium is a powerful tool automates browsers, what you do with it is entirely up to you. Primarily, Selenium is for automating web applications for testing purposes. The primary new feature since Selenium 2.0 is the integration of the WebDriver API. All you need are a Selenium WebDriver; and a collection of language specific bindings to drive a browser, the way it is meant to be driven. Selenium WebDriver is the successor of Selenium Remote Control which has been officially deprecated. WebDriver is designed to provide a simpler, more concise programming interface in addition to addressing some limitations in the Selenium-RC API. Selenium-WebDriver was developed to better support dynamic web pages where elements of a page may change without the page itself being reloaded. WebDriver’s goal is to supply a well-designed object-oriented API that provides improved support for modern advanced web-app testing problems. Selenium-WebDriver makes direct calls to the browser using each browser’s native support for automation. How these direct calls are made, and the features they support depends on the browser you are using. Using Selenium / Webdriver API as an easy automation for a browser. Currently, Varity of frameworks and automation of testing solution successfully automate tests based on Selenium-WebDriver API mechanisms and technics. 
 
 ### 1.2 Robot
-Robot Framework is a generic open source automation framework for acceptance testing, acceptance test driven development (ATDD), and robotic process automation (RPA). It has easy-to-use tabular test data syntax and it utilizes the keyword-driven testing approach. Its testing capabilities can be extended by test libraries implemented either with Python or Java, and users can create new higher-level keywords from existing ones using the same syntax that is used for creating test cases. Robot Framework is operating system and application independent. The core framework is implemented using Python and runs also on Jython (JVM) and IronPython (.NET). [SeleniumLibrary](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/log.html) is a web testing library for Robot Framework. Robot Framework itself is open source software released under Apache License 2.0, and most of the libraries and tools in the ecosystem are also open source. 
+Robot Framework is a generic open source automation framework for acceptance testing, acceptance test driven development (ATDD), and robotic process automation (RPA). It has easy-to-use tabular test data syntax and it utilizes the keyword-driven testing approach. Its testing capabilities can be extended by test libraries implemented either with Python or Java, and users can create new higher-level keywords from existing ones using the same syntax that is used for creating test cases. Robot Framework is operating system and application independent. The core framework is implemented using Python and runs also on Jython (JVM) and IronPython (.NET). **SeleniumLibrary** [, be sure it exists before you work with Robot framework,](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/log.html) is a web testing library for Robot Framework. Robot Framework itself is open source software released under Apache License 2.0, and most of the libraries and tools in the ecosystem are also open source. 
 
 To be continue ....
 
@@ -23,9 +23,11 @@ To be continue ....
 
 ## 2- [IVT-FaceRecognition](https://github.com/houssam98/FaceRecognition) Software Testing Development.
 ### 2.1 Planing
+As the current project is a small school project, we used a simple testing development plan, from three stages only, as shown below.
+ 
 **2.1.1 Requirements, and Specifications**
-[Client story](https://github.com/houssam98/IVT-FaceRecognition-Testing/wiki), 
-and The GUI testing specifications in the scope of the integration, dynamic verification of GUI behavior test cases, and black box testing. So, there is no need for further information about the internal structure or the implemented classes. 
+Based on [Client story](https://github.com/houssam98/IVT-FaceRecognition-Testing/wiki), 
+and The GUI testing specifications **in the scope of ** creating integrated, and dynamic verification of GUI behavior test cases within the concept of black box testing. So, there is no need for further information about the internal structure or the implemented classes. 
 
 ### 2.2 Implementation and Execution
 
@@ -56,7 +58,8 @@ All local machine test results manually, and automated were [100% Successful](ht
 Further testing need to be done with different hosts, operating systems, web-servers, browsers, and screen resolutions.
 Due to the current local server running environment the [cloud cross browsers test did not work.](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/CrossBrowsersTest.jpg)
 
-**Conclusions and Suggestions** All the created structured library for testing, those tests can any time smoothly automated latter smoothly by changing the parameters and variables at the chosen check-points. Even more complete parameters/variable data-sets can be used,Thanks for automation, Recommended that all test cases wrapped into one test suit to be done after launching the project to a web-server. Data-driven tests can also be done and test project database can be generated and documented or even more advanced Modeling testing approach -----> 
+### 2.2.1 Conclusions and Suggestions 
+All the created structured library for testing, those tests can any time smoothly automated latter smoothly by changing the parameters and variables at the chosen check-points. Even more complete parameters/variable data-sets can be used,Thanks for automation, Recommended that all test cases wrapped into one test suit to be done after launching the project to a web-server. Data-driven tests can also be done and test project database can be generated and documented or even more advanced Modeling testing approach -----> 
 To be continue ....
 ***
 **Appendix:**
